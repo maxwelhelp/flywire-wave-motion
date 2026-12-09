@@ -1,0 +1,65 @@
+{
+  "initial": {
+    "accuracy": 0.96875,
+    "contrast": 0.32602977752685547,
+    "active_cell_fraction": 0.755011263324536,
+    "mean_output": 0.0001559603406349197
+  },
+  "trained": {
+    "accuracy": 0.9637500047683716,
+    "contrast": 0.47169554233551025,
+    "active_cell_fraction": 0.653848487827272,
+    "mean_output": 0.00013973546447232366
+  },
+  "flicker": {
+    "accuracy": 0.5,
+    "contrast": 0.11932360380887985,
+    "active_cell_fraction": 0.6552104494419032,
+    "mean_output": 0.00017173604283016175
+  },
+  "train_steps": 70,
+  "test_pairs": 400,
+  "input_cells": 37,
+  "learned_parameters": 2048,
+  "vertices": 442,
+  "anatomical_edges": 6835,
+  "field_cells": 14287,
+  "reichardt": 1.0,
+  "test_seed": 711,
+  "field_parameters_changed": [
+    416,
+    416,
+    395,
+    416
+  ],
+  "train_seed_offset": 65,
+  "relative_gate": true,
+  "logit_scale": 2.0,
+  "activity_cost": 0.32,
+  "field_lr": 0.012,
+  "repeat": true,
+  "mixer_removed": {
+    "accuracy": 0.5,
+    "contrast": 0.0,
+    "active_cell_fraction": 0.6538584336233269,
+    "mean_output": 0.0
+  },
+  "plasticity_removed": {
+    "accuracy": 0.9637500047683716,
+    "contrast": 0.4716344475746155,
+    "active_cell_fraction": 0.6538480169137719,
+    "mean_output": 0.00013972648594062775
+  },
+  "bistability_removed": {
+    "accuracy": 0.96875,
+    "contrast": 0.5073429942131042,
+    "active_cell_fraction": 0.6538477029714385,
+    "mean_output": 7.328252104343846e-05
+  },
+  "internal_delays_removed": {
+    "accuracy": 0.5587499737739563,
+    "contrast": 0.17534379661083221,
+    "active_cell_fraction": 0.7571420015970189,
+    "mean_output": 1.977309239009628e-06
+  }
+}

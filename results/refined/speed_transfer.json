@@ -1,0 +1,17 @@
+{
+  "below_training_speed": {
+    "episodes": 178,
+    "correct": 161,
+    "accuracy": 0.9044943820224719
+  },
+  "above_training_speed": {
+    "episodes": 198,
+    "correct": 186,
+    "accuracy": 0.9393939393939394
+  },
+  "outside_training_speed": {
+    "episodes": 376,
+    "correct": 347,
+    "accuracy": 0.9228723404255319
+  }
+}

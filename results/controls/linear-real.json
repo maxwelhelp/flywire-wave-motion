@@ -1,0 +1,41 @@
+{
+  "initial": {
+    "accuracy": 0.4937500059604645,
+    "contrast": 0.03240586072206497,
+    "active_cell_fraction": 0.8095097700398141,
+    "mean_output": 0.20949912071228027
+  },
+  "trained": {
+    "accuracy": 0.5406250357627869,
+    "contrast": 0.07127424329519272,
+    "active_cell_fraction": 0.8051757639606553,
+    "mean_output": 0.43386194109916687
+  },
+  "flicker": {
+    "accuracy": 0.515625,
+    "contrast": 0.05461255460977554,
+    "active_cell_fraction": 0.8051394675949752,
+    "mean_output": 0.449491411447525
+  },
+  "train_steps": 65,
+  "test_pairs": 160,
+  "input_cells": 37,
+  "learned_parameters": 2048,
+  "vertices": 442,
+  "anatomical_edges": 6835,
+  "field_cells": 14287,
+  "reichardt": 1.0,
+  "test_seed": 20,
+  "field_parameters_changed": [
+    416,
+    416,
+    30,
+    416
+  ],
+  "train_seed_offset": 0,
+  "relative_gate": false,
+  "logit_scale": 1.0,
+  "activity_cost": 0.055,
+  "field_lr": 0.04,
+  "repeat": false
+}

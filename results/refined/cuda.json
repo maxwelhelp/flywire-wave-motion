@@ -1,0 +1,11 @@
+{
+  "accuracy": 0.9637500047683716,
+  "test_episodes": 800,
+  "max_power_error": 1.0186340659856796e-10,
+  "emitted_transitions_first_eight": 3860005,
+  "ms_per_episode_median": {
+    "sparse": 4.527649001829559,
+    "dense": 133.13602899870602
+  },
+  "active_from_executor": 0.6531299948692322
+}

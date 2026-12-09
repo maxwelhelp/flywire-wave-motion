@@ -1,0 +1,29 @@
+{
+  "learnable": {
+    "medium": [
+      512,
+      4
+    ]
+  },
+  "addressed_knots": 416,
+  "changed_per_field": [
+    416,
+    416,
+    416,
+    416
+  ],
+  "max_abs_changes": [
+    2.5861141681671143,
+    2.6259841918945312,
+    3.2227113246917725,
+    2.705322265625
+  ],
+  "field_names": [
+    "speed",
+    "loss",
+    "nonlinearity",
+    "coupling"
+  ],
+  "fixed_input_transduction": true,
+  "raw_output": "mean squared amplitudes at fixed T4 cells"
+}
